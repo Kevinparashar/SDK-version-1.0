@@ -1,0 +1,17 @@
+This is a placeholder for `overview.pdf`.
+
+This environment cannot generate true binary PDF files safely.
+
+SOLUTION / APPROACH
+- Treat `SDK_documentation/Introduction/introduction.txt` as the source of truth.
+- If you need a PDF:
+  - Copy the content into your corporate template (Word/Google Docs/Confluence) and export to PDF.
+  - Or convert the text to PDF using your team’s standard documentation tooling.
+
+WHAT THIS PDF SHOULD CONTAIN (when you export it)
+- Purpose and scope of the SDK
+- Target audience
+- Key capabilities and architecture overview
+- Reading order for new joiners
+
+

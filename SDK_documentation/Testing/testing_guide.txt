@@ -1,0 +1,42 @@
+TESTING GUIDE — SDK Version 1.0
+
+WHY
+- SDKs must remain stable and backward-compatible for multiple teams.
+- Testing prevents regressions and ensures predictable behavior across environments.
+
+WHAT
+Two types of tests exist conceptually:
+1) Unit tests (fast, isolated)
+2) Integration tests (real dependencies like PostgreSQL)
+
+HOW
+Unit tests validate:
+- configuration defaults and parsing
+- error handling and exception types
+- workflow input validation and prompt formatting logic
+- repository logic using mocks (not real DB)
+
+Integration tests validate:
+- database connectivity lifecycle
+- migrations correctness (tables exist and match models)
+- repository CRUD behavior against a real DB
+
+STEPS
+1) Run unit tests first (they should be quick and deterministic).
+2) Configure DB environment only when running integration tests.
+3) If integration tests fail:
+   - verify DB reachability
+   - verify migrations applied
+   - verify schema compatibility
+
+ERROR HANDLING
+- Tests should validate error categories:
+  - AI errors (auth/model/rate limits/workflow inputs)
+  - DB errors (connectivity/migration/schema drift)
+  - API errors (auth/rate limits/validation)
+
+SOLUTIONS
+- Flaky tests: remove external reliance and use fixtures/mocks.
+- Environment mismatch: standardize dependency versions and re-create environments.
+
+

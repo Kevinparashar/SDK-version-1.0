@@ -1,0 +1,99 @@
+# Core Dependencies
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Packaging (optional, for building distribution artifacts)
+build>=1.2.0
+twine>=5.0.0
+
+# LLM Providers
+openai>=1.0.0
+anthropic>=0.7.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-anthropic>=0.1.0
+
+# AI Gateway
+litellm>=1.0.0
+
+# Agent Framework (optional)
+# NOTE: Keep commented until your team confirms the exact Agno package name/version.
+# agno>=<pin>
+huggingface-hub>=0.19.0
+transformers>=4.35.0
+
+# Vector Databases
+pinecone-client>=2.2.0
+chromadb>=0.4.0
+weaviate-client>=3.24.0
+qdrant-client>=1.7.0
+psycopg2-binary>=2.9.0  # For pgvector
+
+# Database ORM + migrations
+SQLAlchemy>=2.0.0
+alembic>=1.13.0
+asyncpg>=0.29.0
+
+# Async and HTTP
+aiohttp>=3.9.0
+httpx>=0.25.0
+tenacity>=8.2.0
+
+# Circuit Breaker
+pybreaker>=1.0.1
+
+# Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0  # For Excel
+python-docx>=1.0.0  # For Word
+PyPDF2>=3.0.0  # For PDF
+Pillow>=10.0.0  # For images
+pytesseract>=0.3.10  # For OCR
+
+# SharePoint/Office365
+Office365-REST-Python-Client>=2.5.0
+
+# Google Drive
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.1.0
+
+# Slack
+slack-sdk>=3.23.0
+
+# Microsoft Teams
+microsoft-graph-api>=0.1.0
+
+# Logging and Monitoring
+structlog>=23.0.0
+python-json-logger>=2.0.0
+
+# Utilities
+cachetools>=5.3.0
+pyyaml>=6.0
+hashlib-compat>=1.0.1
+
+# Type hints
+typing-extensions>=4.8.0
+
+# Testing (for development)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+pytest-mock>=3.12.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+
+# Re-ranking
+rank-bm25>=0.2.2
+
+# Prompt templates
+Jinja2>=3.1.0
+
+# Redis (optional)
+redis>=5.0.0
+
+# Kafka (optional)
+kafka-python>=2.0.2

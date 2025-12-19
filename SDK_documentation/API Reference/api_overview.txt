@@ -1,0 +1,36 @@
+API REFERENCE OVERVIEW — ITSM SDK (SDK Version 1.0)
+
+NOTE ON TERMINOLOGY
+This SDK is a Python library. “API” here means the SDK’s public Python-facing interfaces:
+- modules
+- classes
+- methods
+
+WHY
+- SDK users need a stable, predictable surface to build on.
+- A clear API reference reduces onboarding time and reduces misuse.
+
+WHAT (Public Surface)
+Core entry points:
+- SDK lifecycle entry point (the main SDK object)
+- AI gateway (model execution routing)
+- Workflow manager (templated workflows)
+- ITSM agent (triage + response behavior)
+- Database manager (DB connectivity)
+- Domain models and repositories (Ticket + CRUD patterns)
+
+HOW (How to use the API safely)
+- Prefer the highest-level interface first (SDK lifecycle + agent/workflows).
+- Avoid importing deep internals directly unless you are extending the SDK.
+- Handle exceptions using the SDK’s error taxonomy (do not rely on raw third-party exceptions).
+
+APPROACH (API stability rules)
+- Public methods should remain backward-compatible across minor versions.
+- Breaking changes require a major version bump and a migration guide.
+- Avoid leaking provider-specific parameters into public interfaces.
+
+ERROR HANDLING (general)
+- Prefer SDK-defined error types for predictable handling.
+- Log failures with enough context to debug without exposing secrets.
+
+

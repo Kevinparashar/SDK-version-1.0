@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+  <defs>
+    <style>
+      .title { font: 700 22px Arial, sans-serif; fill: #111; }
+      .subtitle { font: 400 14px Arial, sans-serif; fill: #333; }
+      .box { fill: #ffffff; stroke: #222; stroke-width: 2; rx: 14; }
+      .hdr { font: 700 16px Arial, sans-serif; fill: #111; }
+      .txt { font: 400 13px Arial, sans-serif; fill: #222; }
+      .muted { font: 400 12px Arial, sans-serif; fill: #555; }
+      .arrow { stroke: #222; stroke-width: 2.5; fill: none; marker-end: url(#mEnd); }
+    </style>
+    <marker id="mEnd" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#222"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="760" fill="#f6f6f6"/>
+  <text x="40" y="50" class="title">ITSM SDK — End-to-End Flow (Conceptual)</text>
+  <text x="40" y="78" class="subtitle">This diagram explains how folders connect: foundation → infra/domain → ai → (future etl/udl) with ops/troubleshooting.</text>
+
+  <!-- Foundation -->
+  <rect x="60" y="130" width="360" height="160" class="box"/>
+  <text x="80" y="160" class="hdr">foundation (itsm_sdk/foundation)</text>
+  <text x="80" y="190" class="txt">WHY: shared SDK primitives</text>
+  <text x="80" y="212" class="txt">WHAT: config, logger, exceptions, lifecycle</text>
+  <text x="80" y="234" class="txt">OUTPUT: ready-to-use SDK runtime context</text>
+
+  <!-- Infra -->
+  <rect x="500" y="130" width="360" height="160" class="box"/>
+  <text x="520" y="160" class="hdr">infra (itsm_sdk/infra)</text>
+  <text x="520" y="190" class="txt">WHY: connect to systems (DB, messaging later)</text>
+  <text x="520" y="212" class="txt">WHAT: DB engine/session manager</text>
+  <text x="520" y="234" class="txt">OUTPUT: sessions/clients for other layers</text>
+
+  <!-- Domain -->
+  <rect x="940" y="130" width="360" height="160" class="box"/>
+  <text x="960" y="160" class="hdr">domain (itsm_sdk/domain)</text>
+  <text x="960" y="190" class="txt">WHY: ITSM meaning (tickets, incidents, etc.)</text>
+  <text x="960" y="212" class="txt">WHAT: models + repositories</text>
+  <text x="960" y="234" class="txt">OUTPUT: consistent business data access</text>
+
+  <!-- AI -->
+  <rect x="60" y="360" width="620" height="200" class="box"/>
+  <text x="80" y="390" class="hdr">ai (itsm_sdk/ai)</text>
+  <text x="80" y="420" class="txt">WHY: standardize LLM + workflow + agent patterns</text>
+  <text x="80" y="442" class="txt">WHAT: gateway (LiteLLM), workflow (LangChain templates), agent behaviors</text>
+  <text x="80" y="464" class="txt">OPTIONAL: Agno adapter pattern (pinned version needed)</text>
+  <text x="80" y="486" class="txt">OUTPUT: predictable AI operations for ITSM use cases</text>
+
+  <!-- ETL/UDL (future) -->
+  <rect x="740" y="360" width="560" height="200" class="box"/>
+  <text x="760" y="390" class="hdr">etl + udl (itsm_sdk/etl, itsm_sdk/udl)</text>
+  <text x="760" y="420" class="txt">WHY: ingest enterprise knowledge and store in unified form</text>
+  <text x="760" y="442" class="txt">STATUS: documented scaffolding (implementation can be added incrementally)</text>
+  <text x="760" y="464" class="txt">OUTPUT: unified knowledge store for retrieval/analytics</text>
+
+  <!-- Ops -->
+  <rect x="60" y="610" width="1240" height="110" class="box"/>
+  <text x="80" y="640" class="hdr">Ops & Troubleshooting (docs/OPERATIONS_TROUBLESHOOTING.md)</text>
+  <text x="80" y="668" class="txt">Covers: Python, dependencies, AI (LiteLLM/LangChain/agents), DB (Postgres/Alembic), APIs, internal messaging (NATS patterns), cloud readiness.</text>
+
+  <!-- Arrows -->
+  <path d="M420 210 L500 210" class="arrow"/>
+  <path d="M860 210 L940 210" class="arrow"/>
+  <path d="M240 290 L240 360" class="arrow"/>
+  <path d="M680 460 L740 460" class="arrow"/>
+  <path d="M370 560 L370 610" class="arrow"/>
+  <path d="M1020 560 L1020 610" class="arrow"/>
+
+  <text x="430" y="200" class="muted">uses</text>
+  <text x="870" y="200" class="muted">enables</text>
+  <text x="252" y="330" class="muted">feeds</text>
+  <text x="692" y="450" class="muted">can extend into</text>
+</svg>
+
+

@@ -1,0 +1,40 @@
+COMMON ERRORS — Quick Index (SDK Version 1.0)
+
+WHAT
+This file is a fast lookup index for common problems.
+
+ERROR → SOLUTION
+
+1) “Module not found”
+- Likely cause: wrong interpreter or environment not installed correctly
+- Solution: use a clean environment; ensure dependencies installed; ensure package visible to interpreter
+
+2) “Dependency conflict / cannot install”
+- Likely cause: incompatible dependency versions, mixed global + local installs
+- Solution: recreate environment; stabilize and pin versions
+
+3) “AI unauthorized / model not found / rate limit”
+- Likely cause: missing credentials, wrong model name, provider limits
+- Solution: validate configuration; implement backoff; confirm provider support
+
+4) “DB connection refused / authentication failed”
+- Likely cause: DB down, wrong credentials, network blocks
+- Solution: validate DB status and config; confirm reachability
+
+5) “Table does not exist”
+- Likely cause: migrations not applied
+- Solution: apply migrations consistently, avoid manual DB drift
+
+6) “Workflow input missing”
+- Likely cause: template requires inputs not supplied
+- Solution: validate required workflow inputs and provide them
+
+7) “API 401/403/429”
+- Likely cause: auth scope, token issues, rate limiting
+- Solution: implement OAuth refresh, validate scopes, add rate limit handling
+
+8) “NATS connection/auth issues”
+- Likely cause: server down, TLS mismatch, bad creds, permissions
+- Solution: validate server config and connectivity, implement robust reconnect/backoff
+
+

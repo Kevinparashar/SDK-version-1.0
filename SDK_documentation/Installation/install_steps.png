@@ -1,0 +1,9 @@
+This is a placeholder for `install_steps.png`.
+
+This environment generates diagrams as SVG (text-based images) instead of binary PNG.
+
+SOLUTION
+- Use `SDK_documentation/Installation/install_steps.svg` as the actual image.
+- If your team needs PNG, export the SVG to PNG using your standard tooling.
+
+

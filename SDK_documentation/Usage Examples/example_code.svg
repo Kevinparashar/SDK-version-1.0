@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="520" viewBox="0 0 1300 520">
+  <defs>
+    <style>
+      .title { font: 700 20px Arial, sans-serif; fill: #111; }
+      .hdr { font: 700 15px Arial, sans-serif; fill: #111; }
+      .txt { font: 400 13px Arial, sans-serif; fill: #222; }
+      .box { fill: #fff; stroke: #222; stroke-width: 2; rx: 14; }
+      .arrow { stroke: #222; stroke-width: 2.5; fill: none; marker-end: url(#mEnd); }
+    </style>
+    <marker id="mEnd" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1300" height="520" fill="#f6f6f6"/>
+  <text x="40" y="50" class="title">Usage Flow (Conceptual) — SDK Version 1.0</text>
+
+  <rect x="60" y="110" width="250" height="120" class="box"/>
+  <text x="80" y="140" class="hdr">User Application</text>
+  <text x="80" y="166" class="txt">Calls SDK lifecycle</text>
+  <text x="80" y="188" class="txt">Requests AI workflow/agent</text>
+
+  <rect x="360" y="110" width="260" height="120" class="box"/>
+  <text x="380" y="140" class="hdr">ITSMSDK</text>
+  <text x="380" y="166" class="txt">Initializes config + logger</text>
+  <text x="380" y="188" class="txt">Coordinates components</text>
+
+  <rect x="670" y="80" width="270" height="150" class="box"/>
+  <text x="690" y="110" class="hdr">AI Layer</text>
+  <text x="690" y="136" class="txt">Workflow templates</text>
+  <text x="690" y="158" class="txt">Agent behaviors</text>
+  <text x="690" y="180" class="txt">Gateway routes model calls</text>
+
+  <rect x="980" y="110" width="260" height="120" class="box"/>
+  <text x="1000" y="140" class="hdr">Database/Domain</text>
+  <text x="1000" y="166" class="txt">Repositories (CRUD)</text>
+  <text x="1000" y="188" class="txt">Migrations keep schema consistent</text>
+
+  <rect x="360" y="300" width="880" height="160" class="box"/>
+  <text x="380" y="330" class="hdr">Observability + Troubleshooting</text>
+  <text x="380" y="356" class="txt">Logs + error taxonomy; runbooks for AI/DB/API/NATS/cloud failures</text>
+  <text x="380" y="378" class="txt">Goal: predictable diagnosis and resolution</text>
+
+  <path d="M310 170 L360 170" class="arrow"/>
+  <path d="M620 170 L670 150" class="arrow"/>
+  <path d="M940 170 L980 170" class="arrow"/>
+  <path d="M490 230 L490 300" class="arrow"/>
+</svg>
+
+

@@ -1,0 +1,9 @@
+This is a placeholder for `example_code.png`.
+
+This environment generates diagrams as SVG (text-based images) instead of binary PNG.
+
+SOLUTION
+- Use `SDK_documentation/Usage Examples/example_code.svg` as the actual image.
+- Export SVG to PNG using your standard tooling if your doc platform requires PNG.
+
+

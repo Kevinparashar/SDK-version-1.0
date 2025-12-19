@@ -1,0 +1,35 @@
+INTRODUCTION — ITSM SDK (SDK Version 1.0)
+
+WHY
+- This SDK exists to standardize how teams in the ITSM domain build AI-integrated capabilities (agents, workflows, DB-backed domain models) without reinventing patterns in every project.
+- It reduces risk by providing consistent architecture, predictable error handling, and documentation-first onboarding.
+
+WHAT
+- This is a Python SDK package intended for internal product and platform development in an ITSM organization.
+- It includes:
+  - Foundation layer (configuration, logging, error taxonomy, lifecycle)
+  - Infrastructure layer (PostgreSQL connectivity and future messaging/network clients)
+  - Domain layer (ITSM models and repositories)
+  - AI layer (LiteLLM gateway, LangChain-style templated workflows, agent behaviors, optional Agno adapter strategy)
+  - Scaffolding for ETL and UDL (documented placeholders designed for future production expansion)
+
+HOW (How to read the SDK)
+1) Start at the root README of the repo to understand the big picture (no-code overview).
+2) Read the folder READMEs inside `itsm_sdk/` to understand layering, integration rules, and extension patterns.
+3) Use the examples and tests to understand “expected usage” and “expected correctness.”
+4) Use operational runbooks to troubleshoot failures across AI, Python runtime, DB, API integrations, internal messaging, and cloud concerns.
+
+TARGET AUDIENCE
+- New joiners (developers new to SDK building)
+- Platform/infra engineers (DB, migrations, reliability)
+- AI engineers (workflow/agent patterns, model routing via gateway)
+- ITSM domain engineers (ticket/incident/change model evolution and adapters)
+
+KEY FEATURES (high level)
+- Layered structure and clear responsibilities
+- Centralized AI gateway for model execution routing
+- Template-based workflow execution for predictability
+- Database connectivity patterns and schema migration discipline
+- Documentation and troubleshooting playbooks
+
+

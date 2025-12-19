@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="520" viewBox="0 0 1300 520">
+  <defs>
+    <style>
+      .title { font: 700 20px Arial, sans-serif; fill: #111; }
+      .txt { font: 400 14px Arial, sans-serif; fill: #222; }
+      .hdr { font: 700 15px Arial, sans-serif; fill: #111; }
+      .box { fill: #fff; stroke: #222; stroke-width: 2; rx: 14; }
+      .arrow { stroke: #222; stroke-width: 2.5; fill: none; marker-end: url(#mEnd); }
+    </style>
+    <marker id="mEnd" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1300" height="520" fill="#f6f6f6"/>
+  <text x="40" y="50" class="title">Installation Steps (Conceptual) — SDK Version 1.0</text>
+
+  <rect x="40" y="100" width="240" height="120" class="box"/>
+  <text x="60" y="130" class="hdr">Step A</text>
+  <text x="60" y="156" class="txt">Prepare environment</text>
+  <text x="60" y="178" class="txt">Python version + IDE interpreter</text>
+
+  <rect x="320" y="100" width="240" height="120" class="box"/>
+  <text x="340" y="130" class="hdr">Step B</text>
+  <text x="340" y="156" class="txt">Install dependencies</text>
+  <text x="340" y="178" class="txt">Match requirements contract</text>
+
+  <rect x="600" y="100" width="240" height="120" class="box"/>
+  <text x="620" y="130" class="hdr">Step C</text>
+  <text x="620" y="156" class="txt">Configure environment</text>
+  <text x="620" y="178" class="txt">AI + DB + logging settings</text>
+
+  <rect x="880" y="100" width="240" height="120" class="box"/>
+  <text x="900" y="130" class="hdr">Step D</text>
+  <text x="900" y="156" class="txt">Database readiness</text>
+  <text x="900" y="178" class="txt">Postgres reachable + migrations</text>
+
+  <rect x="460" y="300" width="380" height="140" class="box"/>
+  <text x="480" y="330" class="hdr">Step E</text>
+  <text x="480" y="356" class="txt">Validate</text>
+  <text x="480" y="378" class="txt">Run an example + unit tests</text>
+  <text x="480" y="400" class="txt">Run integration tests when DB is configured</text>
+
+  <path d="M280 160 L320 160" class="arrow"/>
+  <path d="M560 160 L600 160" class="arrow"/>
+  <path d="M840 160 L880 160" class="arrow"/>
+  <path d="M1000 220 L680 300" class="arrow"/>
+</svg>
+
+

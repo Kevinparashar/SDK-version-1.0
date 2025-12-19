@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+  <defs>
+    <style>
+      .title { font: 700 22px Arial, sans-serif; fill: #111; }
+      .subtitle { font: 400 14px Arial, sans-serif; fill: #333; }
+      .box { fill: #fff; stroke: #222; stroke-width: 2; rx: 14; }
+      .hdr { font: 700 16px Arial, sans-serif; fill: #111; }
+      .txt { font: 400 13px Arial, sans-serif; fill: #222; }
+      .muted { font: 400 12px Arial, sans-serif; fill: #555; }
+      .arrow { stroke: #222; stroke-width: 2.5; fill: none; marker-end: url(#mEnd); }
+    </style>
+    <marker id="mEnd" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#222"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1500" height="900" fill="#f6f6f6"/>
+  <text x="40" y="55" class="title">sdk_module — Module Documentation Structure (Parent → Child)</text>
+  <text x="40" y="82" class="subtitle">Each module contains component subfolders plus a docs/README.md describing .py files, orchestration, parameters, and troubleshooting.</text>
+
+  <!-- Root -->
+  <rect x="60" y="120" width="360" height="150" class="box"/>
+  <text x="80" y="150" class="hdr">sdk_module/ (parent)</text>
+  <text x="80" y="178" class="txt">images/ (diagrams)</text>
+  <text x="80" y="200" class="txt">module folders (foundation, infra, ...)</text>
+  <text x="80" y="222" class="txt">VERSION + CHANGELOG + update system</text>
+
+  <!-- Modules row 1 -->
+  <rect x="480" y="120" width="300" height="120" class="box"/>
+  <text x="500" y="150" class="hdr">foundation/</text>
+  <text x="500" y="176" class="txt">submodules + docs/README.md</text>
+
+  <rect x="820" y="120" width="300" height="120" class="box"/>
+  <text x="840" y="150" class="hdr">infra/</text>
+  <text x="840" y="176" class="txt">submodules + docs/README.md</text>
+
+  <rect x="1160" y="120" width="300" height="120" class="box"/>
+  <text x="1180" y="150" class="hdr">domain/</text>
+  <text x="1180" y="176" class="txt">submodules + docs/README.md</text>
+
+  <!-- Modules row 2 -->
+  <rect x="480" y="280" width="300" height="120" class="box"/>
+  <text x="500" y="310" class="hdr">ai/</text>
+  <text x="500" y="336" class="txt">gateway/workflow/agent + docs</text>
+
+  <rect x="820" y="280" width="300" height="120" class="box"/>
+  <text x="840" y="310" class="hdr">etl/</text>
+  <text x="840" y="336" class="txt">pipeline + docs</text>
+
+  <rect x="1160" y="280" width="300" height="120" class="box"/>
+  <text x="1180" y="310" class="hdr">udl/</text>
+  <text x="1180" y="336" class="txt">schema/manager + docs</text>
+
+  <!-- Ops row -->
+  <rect x="480" y="440" width="300" height="120" class="box"/>
+  <text x="500" y="470" class="hdr">tests/</text>
+  <text x="500" y="496" class="txt">unit/integration + docs</text>
+
+  <rect x="820" y="440" width="300" height="120" class="box"/>
+  <text x="840" y="470" class="hdr">alembic/</text>
+  <text x="840" y="496" class="txt">versions + docs</text>
+
+  <rect x="1160" y="440" width="300" height="120" class="box"/>
+  <text x="1180" y="470" class="hdr">examples/</text>
+  <text x="1180" y="496" class="txt">usage scripts + docs</text>
+
+  <!-- Arrows from root -->
+  <path d="M420 180 L480 180" class="arrow"/>
+  <path d="M420 180 L480 340" class="arrow"/>
+  <path d="M420 180 L480 500" class="arrow"/>
+
+  <text x="430" y="170" class="muted">mirrors SDK modules</text>
+</svg>
+
+
