@@ -13,7 +13,7 @@
 - Methods/classes: identified via `class`/`def` lines.
 - Libraries/tools: imports and their purpose (high-level).
 
-_Generated: 2025-12-19T16:50:58_
+_Generated: 2025-12-19T18:56:15_
 
 ## Line-by-line
 
