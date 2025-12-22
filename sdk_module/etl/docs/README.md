@@ -9,7 +9,7 @@ This enables consistent downstream storage (UDL) and later indexing/retrieval.
 
 ## Key `.py` files and what they do
 
-### `itsm_sdk/etl/pipeline.py`
+### `src/itsm_sdk/etl/pipeline.py`
 WHAT IT DOES
 - Normalizes raw records into canonical ETL documents.
 - Enforces minimum validation rules (required identifiers and non-empty content).

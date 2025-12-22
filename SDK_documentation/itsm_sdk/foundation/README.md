@@ -1,4 +1,4 @@
-# Child: `itsm_sdk/foundation/` — Foundation Layer Documentation
+# Child: `src/itsm_sdk/foundation/` — Foundation Layer Documentation
 
 ## WHY
 

@@ -140,7 +140,7 @@ This SDK skeleton **does not implement NATS yet**, but production deployments co
 - replay/backfill
 
 ### Recommended approach
-- Create `itsm_sdk/infra/messaging/nats_client.py` when you implement it.
+- When you implement it, add a new NATS client module under a new infra “messaging” package (for example, a nats client file inside that messaging package), plus a folder README + tests.
 - Add an interface (publish/subscribe/request-reply).
 - Add retry/backoff + connection health checks.
 

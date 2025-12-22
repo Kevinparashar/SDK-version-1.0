@@ -9,7 +9,7 @@ SDK lifecycle and orchestration primitives:
 
 ### Maps to real SDK code
 
-- `itsm_sdk/foundation/sdk.py`
+- `src/itsm_sdk/foundation/sdk.py`
 
 ### How it connects to other modules
 

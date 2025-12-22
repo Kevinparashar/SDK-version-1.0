@@ -9,7 +9,7 @@ Database connectivity and session management for PostgreSQL:
 
 ### Maps to real SDK code
 
-- `itsm_sdk/infra/database.py`
+- `src/itsm_sdk/infra/database.py`
 
 ### How it connects to other modules
 

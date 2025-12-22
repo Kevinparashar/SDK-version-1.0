@@ -9,7 +9,7 @@ SDK-wide error taxonomy and exception patterns:
 
 ### Maps to real SDK code
 
-- `itsm_sdk/foundation/exceptions.py`
+- `src/itsm_sdk/foundation/exceptions.py`
 
 ### How it connects to other modules
 

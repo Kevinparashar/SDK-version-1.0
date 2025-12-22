@@ -6,7 +6,7 @@ Optional integration guidance for plugging an external agent framework (Agno) in
 
 ### Maps to real SDK code
 
-- `itsm_sdk/ai/agno_adapter.py`
+- `src/itsm_sdk/ai/agno_adapter.py`
 
 ### How it connects to other modules
 

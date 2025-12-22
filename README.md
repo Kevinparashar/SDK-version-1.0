@@ -53,12 +53,12 @@ What this SDK is not (yet):
 ### Recommended reading order
 
 1. This root `README.md` (this file)
-2. `itsm_sdk/README.md` (package overview and layering rules)
+2. `src/itsm_sdk/README.md` (package overview and layering rules)
 3. Layer docs:
-   - `itsm_sdk/foundation/README.md`
-   - `itsm_sdk/infra/README.md`
-   - `itsm_sdk/domain/README.md`
-   - `itsm_sdk/ai/README.md`
+   - `src/itsm_sdk/foundation/README.md`
+   - `src/itsm_sdk/infra/README.md`
+   - `src/itsm_sdk/domain/README.md`
+   - `src/itsm_sdk/ai/README.md`
 4. `alembic/README.md` (DB migrations lifecycle)
 5. `examples/README.md` (how developers are expected to use the SDK)
 6. `tests/README.md` (how to validate changes)
@@ -104,21 +104,21 @@ What this SDK is not (yet):
 
 ### Root-level folders
 
-- `itsm_sdk/`: the installable SDK package (all actual SDK logic lives here)
+- `src/itsm_sdk/`: the installable SDK package (all actual SDK logic lives here; repo uses `src/` layout)
 - `examples/`: runnable examples that show correct usage patterns
 - `tests/`: unit and integration tests
 - `alembic/`: migrations folder for PostgreSQL schema changes
 - `docs/`: deep-dive and operational documentation
 - `logs/`: local log output location (for development)
 
-### Inside `itsm_sdk/`
+### Inside `src/itsm_sdk/`
 
-- `foundation/`: config, logger, exceptions, SDK lifecycle entry
-- `infra/`: DB manager and future infrastructure clients
-- `domain/`: ITSM models and repositories
-- `ai/`: gateway/workflow/agent code and optional Agno adapter
-- `etl/`: placeholder with documented future structure and practices
-- `udl/`: placeholder with documented future structure and practices
+- `src/itsm_sdk/foundation/`: config, logger, exceptions, SDK lifecycle entry
+- `src/itsm_sdk/infra/`: DB manager and future infrastructure clients
+- `src/itsm_sdk/domain/`: ITSM models and repositories
+- `src/itsm_sdk/ai/`: gateway/workflow/agent code and optional Agno adapter
+- `src/itsm_sdk/etl/`: placeholder with documented future structure and practices
+- `src/itsm_sdk/udl/`: placeholder with documented future structure and practices
 
 Each of these directories has its own `README.md` explaining:
 - what the folder means
@@ -235,8 +235,8 @@ When you create it:
 
 ### What lives where
 
-- DB connection lifecycle is in `itsm_sdk/infra/`
-- Domain models are in `itsm_sdk/domain/`
+- DB connection lifecycle is in `src/itsm_sdk/infra/`
+- Domain models are in `src/itsm_sdk/domain/`
 - Migrations are in `alembic/`
 
 ### Common operational rule

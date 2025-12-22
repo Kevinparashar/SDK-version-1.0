@@ -1,10 +1,10 @@
-# `itsm_sdk/infra/` — README
+# `src/itsm_sdk/infra/` — README
 
 This folder contains **infrastructure code**: database connections and (later) HTTP clients,
 service adapters, queues, caches, etc.
 
 Infrastructure code is about **how** you connect to systems (PostgreSQL, HTTP, Kafka),
-not **what** the business means (that belongs in `domain/`).
+not **what** the business means (that belongs in the domain layer).
 
 ---
 
@@ -24,18 +24,18 @@ not **what** the business means (that belongs in `domain/`).
 
 ## How this folder connects to others
 
-- `domain/` imports `Base` from `infra/database.py` for SQLAlchemy models.
-- `domain/repository.py` expects an `AsyncSession` created from `DatabaseManager`.
-- `foundation/config.py` provides DB credentials.
+- The domain layer imports `Base` from `src/itsm_sdk/infra/database.py` for SQLAlchemy models.
+- The domain repositories expect an `AsyncSession` created from `DatabaseManager`.
+- `src/itsm_sdk/foundation/config.py` provides DB credentials.
 
 ---
 
 ## Adding a new infrastructure integration (recommended approach)
 
 1. Create a dedicated module
-   - Example: `http_client.py`, `redis_client.py`, `jira_client.py`
+   - Example modules (names only): http client, redis client, Jira client
 
-2. Keep credentials/config in `foundation/config.py`
+2. Keep credentials/config in the foundation config (`src/itsm_sdk/foundation/config.py`)
    - Never hardcode secrets
    - Prefer environment variables + `.env`
 

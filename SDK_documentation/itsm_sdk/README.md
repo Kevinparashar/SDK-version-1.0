@@ -1,8 +1,8 @@
-# Parent: `itsm_sdk/` — SDK Package Documentation
+# Parent: `src/itsm_sdk/` — SDK Package Documentation
 
 ## WHY
 
-`itsm_sdk/` is the **installable Python package** for this repository. This is where all SDK runtime code lives and where developers import from.
+`src/itsm_sdk/` is the **installable Python package folder** for this repository (src-layout). This is where all SDK runtime code lives and where developers import from (`import itsm_sdk`).
 
 ## WHAT
 

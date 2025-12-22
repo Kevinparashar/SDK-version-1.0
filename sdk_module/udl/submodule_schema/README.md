@@ -6,7 +6,7 @@ The canonical schema/contracts for UDL nodes: how “knowledge objects” are re
 
 ### Maps to real SDK code
 
-- `itsm_sdk/udl/schema.py`
+- `src/itsm_sdk/udl/schema.py`
 
 ### How it connects to other modules
 

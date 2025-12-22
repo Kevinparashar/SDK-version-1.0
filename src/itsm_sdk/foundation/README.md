@@ -1,4 +1,4 @@
-# `itsm_sdk/foundation/` — README
+# `src/itsm_sdk/foundation/` — README
 
 The **Foundation layer** provides the SDK’s “always-on basics”:
 - configuration
@@ -35,9 +35,9 @@ This layer must stay **simple and dependency-light** because everything else bui
 
 ## How this folder connects to others
 
-- `infra/` uses `Config` for DB settings and `ITSMLogger` for observability.
-- `ai/` uses `Config` for model settings and `ITSMLogger` for agent/workflow logs.
-- `domain/` uses `exceptions.py` to report predictable failures.
+- The infra layer uses `Config` for DB settings and `ITSMLogger` for observability.
+- The AI layer uses `Config` for model settings and `ITSMLogger` for agent/workflow logs.
+- The domain layer uses `exceptions.py` to report predictable failures.
 
 ---
 

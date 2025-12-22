@@ -9,13 +9,13 @@ Repository patterns and CRUD access for domain entities:
 
 ### Maps to real SDK code
 
-- `itsm_sdk/domain/repository.py`
+- `src/itsm_sdk/domain/repository.py`
 
 ### How it connects to other modules
 
-- Uses `infra/database.py` sessions.
-- Depends on `domain/models.py` schema and Alembic migrations.
-- Uses `foundation/exceptions.py` for error taxonomy and `foundation/logger.py` for observability.
+- Uses `src/itsm_sdk/infra/database.py` sessions.
+- Depends on `src/itsm_sdk/domain/models.py` schema and Alembic migrations.
+- Uses `src/itsm_sdk/foundation/exceptions.py` for error taxonomy and `src/itsm_sdk/foundation/logger.py` for observability.
 
 ### Key keywords / parameters
 

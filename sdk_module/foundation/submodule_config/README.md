@@ -6,7 +6,7 @@ Configuration responsibilities for the SDK “foundation” layer: environment v
 
 ### Maps to real SDK code
 
-- `itsm_sdk/foundation/config.py`
+- `src/itsm_sdk/foundation/config.py`
 
 ### How it connects to other modules
 

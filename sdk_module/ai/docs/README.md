@@ -12,7 +12,7 @@ The AI module standardizes how the SDK executes AI tasks:
 
 ## Key `.py` files and what they do
 
-### `itsm_sdk/ai/gateway.py`
+### `src/itsm_sdk/ai/gateway.py`
 WHAT IT DOES
 - Central AI gateway for LLM execution.
 - Prevents direct provider calls scattered across the codebase.
@@ -32,7 +32,7 @@ COMMON ERRORS / SOLUTIONS
 - Error: rate limiting
   - Solution: implement backoff/retry patterns at gateway boundary for production.
 
-### `itsm_sdk/ai/workflow.py`
+### `src/itsm_sdk/ai/workflow.py`
 WHAT IT DOES
 - Workflow manager that registers template workflows and executes them.
 
@@ -49,7 +49,7 @@ COMMON ERRORS / SOLUTIONS
 - Error: missing required workflow inputs
   - Solution: provide all required inputs and keep workflow contracts backward compatible.
 
-### `itsm_sdk/ai/agent.py`
+### `src/itsm_sdk/ai/agent.py`
 WHAT IT DOES
 - Provides ITSM-specific behavior: triage and response generation.
 
@@ -61,7 +61,7 @@ HOW IT INTERACTS
 - Calls the gateway and workflows to generate outputs.
 - Can be extended to incorporate domain and UDL context later.
 
-### `itsm_sdk/ai/agno_adapter.py`
+### `src/itsm_sdk/ai/agno_adapter.py`
 WHAT IT DOES
 - Wraps an agent-framework instance behind a stable SDK pattern.
 

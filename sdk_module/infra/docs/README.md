@@ -9,7 +9,7 @@ Currently it focuses on PostgreSQL connectivity. This is the right place to add 
 
 ## Key `.py` files and what they do
 
-### `itsm_sdk/infra/database.py`
+### `src/itsm_sdk/infra/database.py`
 WHAT IT DOES
 - Builds and manages the database engine and sessions.
 - Encapsulates connection pooling behavior.

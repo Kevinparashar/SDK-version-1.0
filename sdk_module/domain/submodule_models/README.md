@@ -6,7 +6,7 @@ Business entities and domain vocabulary for ITSM (tickets, enums, classification
 
 ### Maps to real SDK code
 
-- `itsm_sdk/domain/models.py`
+- `src/itsm_sdk/domain/models.py`
 
 ### How it connects to other modules
 

@@ -12,12 +12,12 @@ Schema changes must be controlled and versioned. Alembic provides:
 Children:
 - `versions/` (child): each revision file is one schema change
 Key files:
-- `env.py`: migration runtime configuration (loads DB URL and model metadata)
+- `alembic/env.py`: migration runtime configuration (loads DB URL and model metadata)
 - `script.py.mako`: template for generated migrations
 
 ## HOW (integration)
 
-- Domain models live in `itsm_sdk/domain/`.
+- Domain models live in `src/itsm_sdk/domain/`.
 - Alembic loads SQLAlchemy metadata so it can generate diffs and apply migrations.
 - DB connectivity and configuration come from environment variables (or a secret manager in cloud).
 
@@ -30,7 +30,7 @@ Rules:
 
 ## STEPS (when changing schema)
 
-1. Change domain models in `itsm_sdk/domain/`.
+1. Change domain models in `src/itsm_sdk/domain/`.
 2. Generate a migration revision and review it.
 3. Apply migrations locally and validate.
 4. Add/update integration tests if needed.

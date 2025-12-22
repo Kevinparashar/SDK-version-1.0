@@ -14,7 +14,7 @@ This module is the lowest layer. Everything else depends on it.
 
 ## Key `.py` files and what they do
 
-### `itsm_sdk/foundation/config.py`
+### `src/itsm_sdk/foundation/config.py`
 WHAT IT DOES
 - Defines the configuration contract used by the SDK.
 - Loads values from environment variables (and optional `.env`).
@@ -28,15 +28,15 @@ IMPORTANT KEYWORDS / PARAMETERS
   - LOG_LEVEL, LOG_FILE
 
 HOW IT INTERACTS
-- Used by `infra/database.py` to build DB connection strings.
-- Used by `ai/gateway.py` to choose model/provider settings.
-- Used by `foundation/logger.py` to determine log verbosity/output.
+- Used by `src/itsm_sdk/infra/database.py` to build DB connection strings.
+- Used by `src/itsm_sdk/ai/gateway.py` to choose model/provider settings.
+- Used by `src/itsm_sdk/foundation/logger.py` to determine log verbosity/output.
 
 COMMON ERRORS / SOLUTIONS
 - Error: missing or incorrect configuration values
   - Solution: validate environment configuration and keep it consistent across environments.
 
-### `itsm_sdk/foundation/logger.py`
+### `src/itsm_sdk/foundation/logger.py`
 WHAT IT DOES
 - Initializes a consistent logging interface for the SDK.
 
@@ -51,7 +51,7 @@ COMMON ERRORS / SOLUTIONS
 - Error: log file not created
   - Solution: ensure directory exists and process has write permissions.
 
-### `itsm_sdk/foundation/exceptions.py`
+### `src/itsm_sdk/foundation/exceptions.py`
 WHAT IT DOES
 - Defines stable exception types (SDK-wide taxonomy).
 
@@ -62,7 +62,7 @@ COMMON ERRORS / SOLUTIONS
 - Error: unhandled third-party exceptions leak to consumers
   - Solution: wrap/convert errors into SDK taxonomy at module boundaries.
 
-### `itsm_sdk/foundation/sdk.py`
+### `src/itsm_sdk/foundation/sdk.py`
 WHAT IT DOES
 - The main SDK lifecycle entry point (initialize/close).
 

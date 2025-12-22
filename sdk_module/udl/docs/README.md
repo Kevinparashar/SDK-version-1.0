@@ -9,7 +9,7 @@ It provides consistent semantics for retrieval, versioning, and soft-delete beha
 
 ## Key `.py` files and what they do
 
-### `itsm_sdk/udl/schema.py`
+### `src/itsm_sdk/udl/schema.py`
 WHAT IT DOES
 - Defines the canonical UDL node contract and node types.
 
@@ -24,7 +24,7 @@ HOW IT INTERACTS
 - ETL output is mapped into UDL nodes.
 - AI retrieval can later read from UDL nodes.
 
-### `itsm_sdk/udl/manager.py`
+### `src/itsm_sdk/udl/manager.py`
 WHAT IT DOES
 - Minimal in-memory UDL manager:
   - store (upsert)

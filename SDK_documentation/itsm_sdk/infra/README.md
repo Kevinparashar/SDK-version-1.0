@@ -1,4 +1,4 @@
-# Child: `itsm_sdk/infra/` — Infrastructure Layer Documentation
+# Child: `src/itsm_sdk/infra/` — Infrastructure Layer Documentation
 
 ## WHY
 

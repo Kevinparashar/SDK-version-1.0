@@ -1,4 +1,4 @@
-# `itsm_sdk/` (SDK Package) — README
+# `src/itsm_sdk/` (SDK Package) — README
 
 This folder contains the **actual installable Python package** for the ITSM SDK.
 When someone runs `pip install -e .` (editable install) or installs a built wheel,

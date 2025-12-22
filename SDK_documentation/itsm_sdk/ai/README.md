@@ -1,4 +1,4 @@
-# Child: `itsm_sdk/ai/` — AI Layer Documentation
+# Child: `src/itsm_sdk/ai/` — AI Layer Documentation
 
 ## WHY
 

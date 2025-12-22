@@ -17,7 +17,7 @@ It is structured to look and read like standard product documentation:
   - Each module folder contains:
     - component subfolders (for mental grouping)
     - `docs/README.md` (the module’s documentation entry point)
-    - `py/` (a snapshot copy of the real SDK’s Python files for analysis inside `sdk_module/`)
+    - `sdk_module/<module>/py/` (a snapshot copy of the real SDK’s Python files for analysis inside `sdk_module/`)
 - `VERSION`
   - Documentation package version (align with SDK versioning strategy).
 - `CHANGELOG.md`
@@ -26,7 +26,7 @@ It is structured to look and read like standard product documentation:
   - The process that keeps docs in sync with SDK changes.
  - `generate_line_by_line_docs.py`
    - Generates line-by-line explanations for every `.py` file under `sdk_module/*/py/`.
- - `docs/py_line_by_line/` (inside each module folder)
+ - `sdk_module/<module>/docs/py_line_by_line/` (inside each module folder)
    - Generated markdown: one file per `.py`, explaining each line (stored with the same module name).
 
 ## How to use this documentation
@@ -46,7 +46,7 @@ The documentation here explains:
 - what parameters matter
 - and how to troubleshoot failures
 
-## Source snapshot note (why `py/` exists here)
+## Source snapshot note (why the snapshot folders exist here)
 
 The original SDK Python code lives in `src/itsm_sdk/` (src/ layout), plus supporting folders like `tests/`, `examples/`, and `alembic/`.
 

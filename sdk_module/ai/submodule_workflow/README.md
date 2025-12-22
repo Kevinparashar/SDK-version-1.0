@@ -9,7 +9,7 @@ Workflow orchestration for repeatable AI tasks:
 
 ### Maps to real SDK code
 
-- `itsm_sdk/ai/workflow.py`
+- `src/itsm_sdk/ai/workflow.py`
 
 ### How it connects to other modules
 

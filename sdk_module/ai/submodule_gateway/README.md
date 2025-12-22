@@ -9,7 +9,7 @@ Unified LLM access through a single gateway boundary:
 
 ### Maps to real SDK code
 
-- `itsm_sdk/ai/gateway.py`
+- `src/itsm_sdk/ai/gateway.py`
 
 ### How it connects to other modules
 

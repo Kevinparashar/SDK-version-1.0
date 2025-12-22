@@ -1,4 +1,4 @@
-# Child: `itsm_sdk/domain/` — Domain Layer Documentation
+# Child: `src/itsm_sdk/domain/` — Domain Layer Documentation
 
 ## WHY
 

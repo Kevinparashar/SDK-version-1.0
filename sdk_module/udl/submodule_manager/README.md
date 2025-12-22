@@ -11,7 +11,7 @@ UDL storage/retrieval behaviors:
 
 ### Maps to real SDK code
 
-- `itsm_sdk/udl/manager.py`
+- `src/itsm_sdk/udl/manager.py`
 
 ### How it connects to other modules
 

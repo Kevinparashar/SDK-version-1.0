@@ -1,4 +1,4 @@
-# `itsm_sdk/ai/` — README
+# `src/itsm_sdk/ai/` — README
 
 This folder contains **AI-facing SDK components**:
 - the LLM gateway (`AIGateway`) powered by **LiteLLM**
@@ -35,15 +35,15 @@ This folder contains **AI-facing SDK components**:
 
 ## How this folder connects to others
 
-- Uses `foundation/` for:
+- Uses the foundation layer (under `src/itsm_sdk/foundation/`) for:
   - config (`Config`)
   - logging (`ITSMLogger`)
   - exceptions (`AIError`)
 
-Later (as SDK grows), `ai/` commonly talks to:
-- `domain/` for ticket / incident structures
-- `infra/` for DB-backed retrieval and tool integrations
-- `udl/` for unified knowledge storage feeding retrieval
+Later (as SDK grows), the AI layer commonly talks to:
+- the domain layer for ticket / incident structures
+- the infra layer for DB-backed retrieval and tool integrations
+- the UDL layer for unified knowledge storage feeding retrieval
 
 ---
 

@@ -1,4 +1,4 @@
-# `itsm_sdk/etl/` — README
+# `src/itsm_sdk/etl/` — README
 
 This folder contains the **ETL / ingestion pipeline** of the SDK.
 
@@ -6,7 +6,7 @@ In an ITSM AI SDK, ETL is where you:
 - ingest content from enterprise sources (SharePoint, Google Drive, Jira, Teams, Slack, PDFs)
 - extract text + metadata
 - normalize + validate it
-- prepare it for storage in the UDL layer (`itsm_sdk/udl/`)
+- prepare it for storage in the UDL layer (`src/itsm_sdk/udl/`)
 
 ---
 
@@ -21,17 +21,18 @@ It is designed to be extended with real connectors/parsers/validators as the SDK
 
 ## Recommended sub-structure (when you implement ETL)
 
-- `connectors/` (source-specific pull/webhook connectors)
-- `parsers/` (PDF/DOCX/OCR extractors)
-- `normalization/` (canonical schemas + mapping)
-- `validation/` (schema checks, DLQ/quarantine behaviors)
-- `pipelines/` (orchestration, batch vs streaming)
+- Suggested sub-areas (to be created when you implement full ETL):
+  - connectors (source-specific pull/webhook connectors)
+  - parsers (PDF/DOCX/OCR extractors)
+  - normalization (canonical schemas + mapping)
+  - validation (schema checks, DLQ/quarantine behaviors)
+  - pipelines (orchestration, batch vs streaming)
 
 ---
 
 ## How ETL connects to other layers
 
-- ETL outputs data into **UDL** (`itsm_sdk/udl/`)
+- ETL outputs data into **UDL** (`src/itsm_sdk/udl/`)
 - AI retrieval workflows use UDL (or vector DB) as knowledge source
 - Infra may provide queues/streams/caches to scale ETL
 

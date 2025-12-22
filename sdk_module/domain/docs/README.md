@@ -9,7 +9,7 @@ It is where you model entities like tickets/incidents/changes and provide reposi
 
 ## Key `.py` files and what they do
 
-### `itsm_sdk/domain/models.py`
+### `src/itsm_sdk/domain/models.py`
 WHAT IT DOES
 - Defines ITSM domain entities (currently Ticket) and domain enums such as priority/category.
 
@@ -25,7 +25,7 @@ COMMON ERRORS / SOLUTIONS
 - Error: enum mismatch between code and DB
   - Solution: treat enum changes as schema migrations; validate upgrade/downgrade carefully.
 
-### `itsm_sdk/domain/repository.py`
+### `src/itsm_sdk/domain/repository.py`
 WHAT IT DOES
 - Provides repository methods (CRUD) with predictable behavior for SDK consumers.
 

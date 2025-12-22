@@ -41,7 +41,7 @@ Alembic provides a controlled, versioned way to:
 
 ## How to create a new migration
 
-- Make model changes in `itsm_sdk/domain/models.py`
+- Make model changes in `src/itsm_sdk/domain/models.py`
 - Then run:
   - `alembic revision -m "describe change" --autogenerate`
 - Review the generated diff carefully (don’t blindly trust autogenerate)

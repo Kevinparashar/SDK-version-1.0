@@ -6,7 +6,7 @@ Logging primitives used across the SDK: formatting, handlers, log level mapping,
 
 ### Maps to real SDK code
 
-- `itsm_sdk/foundation/logger.py`
+- `src/itsm_sdk/foundation/logger.py`
 
 ### How it connects to other modules
 

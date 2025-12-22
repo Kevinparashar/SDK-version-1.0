@@ -1,4 +1,4 @@
-# `itsm_sdk/domain/` — README
+# `src/itsm_sdk/domain/` — README
 
 This folder contains the **ITSM business domain**:
 - data models (e.g., tickets)
@@ -28,13 +28,13 @@ Rule: this folder should express **business meaning**, not infrastructure detail
 
 ## How this folder connects to others
 
-- Depends on `infra/database.py` for `Base` and sessions.
-- Uses `foundation/logger.py` and `foundation/exceptions.py` to provide consistent behavior.
+- Depends on the infra database layer (see `src/itsm_sdk/infra/database.py`) for `Base` and sessions.
+- Uses the foundation layer (see `src/itsm_sdk/foundation/logger.py` and `src/itsm_sdk/foundation/exceptions.py`) to provide consistent behavior.
 
 Typical flow:
 1. `infra.DatabaseManager` creates a session
 2. `domain.TicketRepository` uses the session for CRUD
-3. `ai/` can call domain services to enrich agent workflows
+3. the AI layer can call domain services to enrich agent workflows
 
 ---
 

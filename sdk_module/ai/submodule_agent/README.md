@@ -9,7 +9,7 @@ ITSM-specific AI behaviors (agent responsibilities), for example:
 
 ### Maps to real SDK code
 
-- `itsm_sdk/ai/agent.py`
+- `src/itsm_sdk/ai/agent.py`
 
 ### How it connects to other modules
 

@@ -1,4 +1,4 @@
-# Child: `itsm_sdk/etl/` — ETL Layer Documentation (Scaffold)
+# Child: `src/itsm_sdk/etl/` — ETL Layer Documentation (Scaffold)
 
 ## WHY
 
@@ -15,7 +15,7 @@ This layer is currently documented scaffolding; it is meant to be expanded incre
 ## HOW (integration)
 
 ETL writes to:
-- `itsm_sdk/udl/` (Unified Data Layer)
+- `src/itsm_sdk/udl/` (Unified Data Layer)
 
 AI retrieval can later read from:
 - UDL or derived indexes (vector DB, text search)

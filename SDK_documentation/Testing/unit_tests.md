@@ -15,7 +15,7 @@ Unit tests should cover:
 
 ## STEPS
 
-1. Add unit tests whenever you add or change behavior in `itsm_sdk/`.
+1. Add unit tests whenever you add or change behavior in `src/itsm_sdk/`.
 2. Mock external boundaries:
    - AI gateway calls
    - DB sessions

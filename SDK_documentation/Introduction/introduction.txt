@@ -15,7 +15,7 @@ WHAT
 
 HOW (How to read the SDK)
 1) Start at the root README of the repo to understand the big picture (no-code overview).
-2) Read the folder READMEs inside `itsm_sdk/` to understand layering, integration rules, and extension patterns.
+2) Read the folder READMEs inside `src/itsm_sdk/` to understand layering, integration rules, and extension patterns.
 3) Use the examples and tests to understand “expected usage” and “expected correctness.”
 4) Use operational runbooks to troubleshoot failures across AI, Python runtime, DB, API integrations, internal messaging, and cloud concerns.
 

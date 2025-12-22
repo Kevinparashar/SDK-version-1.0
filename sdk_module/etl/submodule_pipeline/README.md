@@ -6,7 +6,7 @@ Normalization logic that converts raw records (from many sources) into a canonic
 
 ### Maps to real SDK code
 
-- `itsm_sdk/etl/pipeline.py`
+- `src/itsm_sdk/etl/pipeline.py`
 
 ### How it connects to other modules
 

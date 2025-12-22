@@ -15,7 +15,7 @@ Children:
 
 ## HOW (integration)
 
-- Unit tests validate folder-level logic in `itsm_sdk/` without real network/DB.
+- Unit tests validate folder-level logic in `src/itsm_sdk/` without real network/DB.
 - Integration tests validate cross-component wiring (DB manager + repository + models).
 
 ## APPROACH

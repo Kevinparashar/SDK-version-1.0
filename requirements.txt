@@ -63,7 +63,9 @@ google-auth-oauthlib>=1.1.0
 slack-sdk>=3.23.0
 
 # Microsoft Teams
-microsoft-graph-api>=0.1.0
+# NOTE: Microsoft Graph Python SDK packages on PyPI are `msgraph-sdk` / `msgraph-core`.
+# `microsoft-graph-api` is not a valid distribution name.
+msgraph-sdk>=1.0.0
 
 # Logging and Monitoring
 structlog>=23.0.0
@@ -72,7 +74,7 @@ python-json-logger>=2.0.0
 # Utilities
 cachetools>=5.3.0
 pyyaml>=6.0
-hashlib-compat>=1.0.1
+# NOTE: `hashlib` is part of Python's standard library; no external dependency needed.
 
 # Type hints
 typing-extensions>=4.8.0

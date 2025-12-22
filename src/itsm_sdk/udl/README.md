@@ -1,4 +1,4 @@
-# `itsm_sdk/udl/` — README
+# `src/itsm_sdk/udl/` — README
 
 This folder is reserved for the **Unified Data Layer (UDL)**.
 
@@ -30,8 +30,9 @@ This removes "placeholder-only" gaps while keeping the implementation simple eno
 
 - `schema.py` (canonical schema definitions + versioning)
 - `manager.py` (store/retrieve/update/delete + dedup/version logic)
-- `storage/` (Postgres tables, object storage, cache)
-- `index/` (optional: vector indexes, text search indexes)
+- Suggested sub-areas (to be created when you implement persistence/indexing):
+  - storage (Postgres tables, object storage, cache)
+  - index (optional: vector indexes, text search indexes)
 
 ---
 
